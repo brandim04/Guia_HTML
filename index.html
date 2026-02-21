@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Guia de HTML5</title>
+
+    <style>
+        body {
+            background-color: #ffe6f0;
+            font-family: Arial, sans-serif;
+            color: #4d004d;
+            margin: 0;
+        }
+
+        header {
+            background-color: #ffb3d9;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li {
+            display: inline;
+            margin: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #800040;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff0f5;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #cc6699;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #ffb3d9;
+        }
+
+        footer {
+            background-color: #ffb3d9;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        aside {
+            background-color: #ffd6eb;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        pre {
+            background-color: #ffe6f2;
+            padding: 10px;
+            overflow-x: auto;
+        }
+
+        button {
+            background-color: #ff66b2;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Guia Rosa de HTML5</h1>
+    <p>Aprendendo HTML5 passo a passo</p>
+
+    <nav>
+        <ul>
+            <li><a href="#estrutura">Estrutura</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#listas">Listas</a></li>
+            <li><a href="#tabelas">Tabelas</a></li>
+            <li><a href="#imagem">Imagem</a></li>
+            <li><a href="#video">Vídeo</a></li>
+            <li><a href="#formulario">Formulário</a></li>
+            <li><a href="#bonus">Bônus</a></li>
+            <li><a href="#material">Material</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="estrutura">
+    <h2>1. Estrutura Básica do HTML</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Título&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+Conteúdo aqui
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+    <p>O head contém configurações e o body contém o conteúdo visível da página.</p>
+</section>
+
+<section id="menu">
+    <h2>2. Como Criar um Menu Navegável</h2>
+
+    <p>Para criar um menu interno usamos a tag &lt;nav&gt; com links &lt;a&gt;.</p>
+
+<pre>
+&lt;nav&gt;
+  &lt;a href="#estrutura"&gt;Estrutura&lt;/a&gt;
+&lt;/nav&gt;
+</pre>
+
+    <p>O atributo <strong>href="#estrutura"</strong> aponta para uma seção que possui o atributo:</p>
+
+<pre>
+&lt;section id="estrutura"&gt;
+&lt;/section&gt;
+</pre>
+
+    <p>
+        Quando o usuário clica no link, o navegador rola automaticamente
+        até a seção correspondente.
+    </p>
+</section>
+
+<section id="listas">
+    <h2>3. Listas</h2>
+
+    <p>Usamos &lt;ol&gt; para listas numeradas e &lt;ul&gt; para listas com marcadores.</p>
+
+<pre>
+&lt;ol&gt;
+  &lt;li&gt;Item&lt;/li&gt;
+&lt;/ol&gt;
+</pre>
+
+    <ol>
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ol>
+
+<pre>
+&lt;ul&gt;
+  &lt;li&gt;Item&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+    <ul>
+        <li>Item A</li>
+        <li>Item B</li>
+    </ul>
+</section>
+
+<section id="tabelas">
+    <h2>4. Tabelas</h2>
+
+    <ul>
+        <li><strong>&lt;table&gt;</strong> → Define a tabela.</li>
+        <li><strong>&lt;thead&gt;</strong> → Cabeçalho da tabela.</li>
+        <li><strong>&lt;tbody&gt;</strong> → Corpo da tabela.</li>
+        <li><strong>&lt;tr&gt;</strong> → Linha.</li>
+        <li><strong>&lt;th&gt;</strong> → Célula de título.</li>
+        <li><strong>&lt;td&gt;</strong> → Célula de dados.</li>
+    </ul>
+
+<pre>
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Nome&lt;/th&gt;
+      &lt;th&gt;Idade&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+&lt;/table&gt;
+</pre>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ana</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Larissa</td>
+                <td>21</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="imagem">
+    <h2>5. Como Inserir Imagem</h2>
+
+<pre>
+&lt;img src="imagem.jpg" alt="Descrição"&gt;
+</pre>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
+         alt="Logo HTML5" width="150">
+</section>
+
+<section id="video">
+    <h2>6. Como Inserir Vídeo</h2>
+
+<pre>
+&lt;iframe src="LINK" width="560" height="315"&gt;&lt;/iframe&gt;
+</pre>
+
+    <iframe width="400" height="250"
+        src="https://www.youtube.com/embed/Ejkb_YpuHWs"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<section id="formulario">
+    <h2>7. Formulário</h2>
+
+<pre>
+&lt;form&gt;
+  &lt;label&gt;Nome&lt;/label&gt;
+  &lt;input type="text"&gt;
+  &lt;button&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+
+    <form>
+        <label>Nome:</label><br>
+        <input type="text"><br><br>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<section id="bonus">
+    <h2>8. Bônus</h2>
+
+<pre>
+&lt;style&gt;
+body {
+  background-color: #ffe6f0;
+}
+&lt;/style&gt;
+</pre>
+
+    <p>Usei CSS dentro da tag style para deixar tudo rosa (amo).</p>
+
+<pre>
+&lt;pre&gt;
+&lt;img&gt;
+&lt;/pre&gt;
+</pre>
+
+    <p>Usei a tag pre e substituí &lt; por &amp;lt; para mostrar o código sem executar.</p>
+</section>
+
+<section id="material">
+    <h2>9. Material de Apoio</h2>
+
+    <ul>
+        <li>
+            <a href="https://www.youtube.com/playlist?list=PLHz_AreHm4dlAnJ_jJtV29RFxnPHDuk9o" target="_blank">
+                Curso HTML5 e CSS3 - Curso em Vídeo (Gustavo Guanabara)
+            </a>
+        </li>
+        <li>
+            <a href="https://www.youtube.com/watch?v=Fhy-5CtVkiM" target="_blank">
+                HTML em 1 hora - Rocketseat
+            </a>
+        </li>
+        <li>
+            <a href="https://www.amazon.com.br/dp/8575227799" target="_blank">
+                HTML5 e CSS3: Domine a Web do Futuro - Tiago Albineli Cassemiro
+            </a>
+        </li>
+    </ul>
+
+    <p>Os links utilizam target="_blank" para abrir em nova aba.</p>
+</section>
+
+</main>
+
+<aside>
+    <p>Dica: use sempre tags semânticas para organizar melhor seu código.</p>
+</aside>
+
+<footer>
+    <p>Projeto Final - Programação Web</p>
+    <p>Aluna: Larissa Brandim</p>
+    <p>UNIFSA - 2026</p>
+</footer>
+
+</body>
+</html>
