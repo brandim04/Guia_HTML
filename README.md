@@ -4,6 +4,14 @@ Projeto desenvolvido para a disciplina de Programação Web com o objetivo de en
 
 ---
 
+## 🌐 Acesse o Projeto Online
+
+O site está disponível em:
+
+👉 https://brandim04.github.io/Guia_HTML/
+
+---
+
 ## 📚 Objetivo do Projeto
 
 Este site foi criado para demonstrar na prática:
